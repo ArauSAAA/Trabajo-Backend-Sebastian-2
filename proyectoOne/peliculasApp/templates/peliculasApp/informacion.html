@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    {% load static %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Django - Documentación</title>
+  <link href="{% static "peliculasApp/css/estilosInfo.css" %}" rel="stylesheet">
+  
+</head>
+<body>
+    <nav>
+        <a class="links"  href="{% url "my_index" %}">Taquilla de Peliculas</a>
+        <a class="links"  href="{% url "my_info" %}" target="_blank">informacion</a>
+        <a class="links"  href="{% url "my_login" %}" target="_blank">login</a>
+    </nav>
+  <header>
+    <h1>📘 {{header.h1}}</h1>
+    <p>{{header.p}}</p>
+  </header>
+
+  <div class="container">
+    <h2>{{container.h2}}</h2>
+    <p>{{container.p1}}</p>
+    <p><code>{{container.p1}}</code></p>
+
+    <h2>{{creacion_proyecto.h2}}</h2>
+    <p>{{creacion_proyecto.p1}}</p>
+    <p><code>{{creacion_proyecto.p2}}</code></p>
+
+    <h2>{{creacion_app.h2}}</h2>
+    <p>{{creacion_app.p1}}<em>peliculasApp</em> con:</p>
+    <p><code>{{creacion_app.p2}}</code></p>
+
+    <h2>{{configuracion.h2}}</h2>
+    <ul>
+      <li>{{configuracion.li1}} <code>peliculasApp</code> en <code>settings.py</code>.</li>
+      <li>{{configuracion.li2}} <code>templates/</code>.</li>
+      <li>{{configuracion.li3}}<code>static/</code> (CSS, imágenes, JS).</li>
+    </ul>
+
+    <h2>{{modelsBdd.h2}}</h2>
+    <p>{{modelsBdd.p}}<code>models.py</code> y se aplicaron las migraciones:</p>
+    <p><code>{{modelsBdd.p2}}</code></p>
+    <p><code>{{modelsBdd.p3}}</code></p>
+
+    <h2>{{vistas.h2}}</h2>
+    <p>{{vistas.p}} <code>views.py</code> y se enlazaron con las rutas en <code>urls.py</code>.</p>
+
+    <h2>{{servidor.h2}}</h2>
+    <p>{{servidor.p}}</p>
+    <p><code>{{servidor.p2}}</code></p>
+
+    <h2>{{servidor.h22}}</h2>
+    <p>{{servidor.p3}}</p>
+  </div>
+
+  <footer>
+    &copy; 2025 Proyecto Django - Documentación
+  </footer>
+</body>
+</html>
